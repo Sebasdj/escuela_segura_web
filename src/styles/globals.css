@@ -1,0 +1,59 @@
+:root {
+  /* --------------------------------------------------
+   🎨 COLOR BASE (PRINCIPAL)
+   - Azul suave (#4A90E2 o #5DADE2)
+  -------------------------------------------------- */
+  --color-primary: #4A90E2;
+  --color-primary-light: #5DADE2;
+  --color-primary-dark: #4178C0;
+
+  /* --------------------------------------------------
+   🌿 COLOR SECUNDARIO
+   - Verde menta / verde suave (#A8E6CF o #81C784)
+  -------------------------------------------------- */
+  --color-secondary: #81C784;
+  --color-secondary-light: #A8E6CF;
+  --color-secondary-dark: #66BB6A;
+
+  /* --------------------------------------------------
+   🌞 COLOR DE ACENTO
+   - Amarillo claro / coral suave (#F9E79F o #FAD7A0)
+  -------------------------------------------------- */
+  --color-accent: #FAD7A0;
+  --color-accent-light: #F9E79F;
+  --color-accent-dark: #F5C36C;
+
+  /* --------------------------------------------------
+   🧱 COLOR DE FONDO / INTERFAZ
+   - Gris muy claro / blanco cálido (#F7F9FC o #FAFAFA)
+  -------------------------------------------------- */
+  --color-background: #F7F9FC;
+  --color-background-light: #FAFAFA;
+
+  /* --------------------------------------------------
+   📝 COLOR DE TEXTO
+   - Gris oscuro / azul grisáceo (#34495E o #2C3E50)
+  -------------------------------------------------- */
+  --color-text: #2C3E50;
+  --color-text-muted: #34495E;
+  --color-text-inverse: #FFFFFF;
+
+  /* --------------------------------------------------
+   ⚠️ COLOR DE ESTADOS / ALERTAS
+   - Rojo suave (#E57373)
+  -------------------------------------------------- */
+  --color-error: #E57373;
+  --color-error-dark: #D32F2F;
+  --color-error-light: #FFCDD2;
+}
+
+
+button.btn {
+  padding: 0.5rem 1.05rem;
+  border-radius: 9px;
+  
+  font-size: .875rem;
+  font-weight: 600;
+  
+  cursor: pointer;
+}

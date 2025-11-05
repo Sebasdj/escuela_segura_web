@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  
+  /*
+  |--------------------------------------------------------------------------
+  | BLUE (PRIMARY ROLE)
+  |--------------------------------------------------------------------------
+  */
+  --color-blue-pj: #4A90E2;          /* Primary Default */
+  --color-blue-light-pj: #5DADE2;     /* Primary Lighter option */
+  --color-blue-dark-pj: #4178C0;      /* Primary Darker option */
+
+  /*
+  |--------------------------------------------------------------------------
+  | GREEN (SECONDARY ROLE)
+  |--------------------------------------------------------------------------
+  */
+  --color-green-pj: #81C784;          /* Secondary Default */
+  --color-green-light-pj: #A8E6CF;    /* Secondary Lighter option (Mint) */
+  --color-green-dark-pj: #66BB6A;     /* Secondary Darker option */
+
+  /*
+  |--------------------------------------------------------------------------
+  | YELLOW/ORANGE (ACCENT ROLE)
+  |--------------------------------------------------------------------------
+  */
+  --color-orange-soft-pj: #FAD7A0;    /* Accent Default (Soft Coral) */
+  --color-yellow-pale-pj: #F9E79F;    /* Accent Lighter option (Light Yellow) */
+  --color-orange-dark-pj: #F5C36C;    /* Accent Darker option */
+
+  /*
+  |--------------------------------------------------------------------------
+  | GRAY (BACKGROUND & TEXT ROLES)
+  |--------------------------------------------------------------------------
+  */
+  --color-gray-pale-pj: #F7F9FC;      /* Background Default (Very Light Gray) */
+  --color-gray-ultra-pj: #FAFAFA;     /* Background Lighter option (White Warm) */
+
+  --color-gray-strong-pj: #2C3E50;    /* Text Default (Dark Blue/Grayish Blue) */
+  --color-gray-deep-pj: #34495E;      /* Text Muted (Slightly Lighter) */
+  --color-white-pj: #FFFFFF;          /* Text Inverse */
+
+  /*
+  |--------------------------------------------------------------------------
+  | RED (ERROR/STATUS ROLE)
+  |--------------------------------------------------------------------------
+  */
+  --color-red-soft-pj: #E57373;       /* Error Default */
+  --color-red-dark-pj: #D32F2F;       /* Error Darker option */
+  --color-red-light-pj: #FFCDD2;      /* Error Lighter option */
+}
+
